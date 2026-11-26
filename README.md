@@ -14,7 +14,7 @@ Lower log loss is better.
 
 | Candidate                            | OOF log loss | Kaggle public | Kaggle private |
 | -------------------------------------- | -------------: | --------------: | ---------------: |
-| Model A: A2-14 Wider SimpleCNN       |     0.267826 |       0.21774 |        0.21644 |
+| Model A: A2-14 Wider SimpleCNN       |     0.267826 |       0.21644 |        0.21774 |
 | Model B: E2 High-resolution ResNet18 |     0.233001 |       0.19612 |        0.19655 |
 | Model C: C5b Multi-seed LightGBM     |     0.162576 |       0.14293 |        0.13985 |
 | Equal three-model average            |     0.182347 |       0.16385 |        0.16187 |
